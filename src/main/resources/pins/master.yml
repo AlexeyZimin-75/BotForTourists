@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: pins/001-create-users-table.yml
+  - include:
+      file: pins/002-create-locations-table.yml
+  - include:
+      file: pins/003-insert-initial-data.yml

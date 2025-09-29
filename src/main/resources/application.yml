@@ -1,0 +1,7 @@
+bot:
+  name: "PinCityBot"
+  token: ${BOT_TOKEN:8294332666:AAHAFVHVP5ZMutAHDtga0WKvsmPKE9JYR1k}
+
+logging:
+  level:
+    org.example: DEBUG
